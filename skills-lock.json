@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "skills": {
+    "docx-generator": {
+      "source": "jwynia/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/general/document-processing/word/docx-generator/SKILL.md",
+      "computedHash": "172e0875a9bee01fac127565a3960bc01c454c086e4bf6bd4a9e0cdc3ddfa263"
+    },
+    "docx-manipulation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "skillPath": "docx-manipulation/SKILL.md",
+      "computedHash": "8a6022f9be78b6565e9e8356dae50c061a1090f06982fcbbae67fddc9be98a5d"
+    },
+    "latex-thesis-zh": {
+      "source": "bahayonghang/academic-writing-skills",
+      "sourceType": "github",
+      "skillPath": "academic-writing-skills/latex-thesis-zh/SKILL.md",
+      "computedHash": "6ab9305aa4e171659a40cb593b17399072359e2d2a7f10e7fb382cc5a9360fdf"
+    }
+  }
+}
